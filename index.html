@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title></title>
+	</head>
+	<style>
+		.fuqin{
+			width: 400px;
+			height: 400px;
+			animation: zhuandong 2s ease-in infinite;
+			/* animation:动画名称 动画执行时间 动画执行方式 动画执行次数
+			 linear 匀速转动
+			 ease 先慢速再快速在慢速
+			 ease-in 先慢后快
+			 ease-out 先快后慢*/
+		}
+		.son{
+			width: 0;
+			height: 0;
+			border-width: 100px;
+			border-style: solid;
+			/* 边框模式
+			 dashed虚线
+			 dotted点线
+			 double双实线
+			 solid实线*/
+			border-color: blue;
+			/* 上 右 下 左 */
+			float: left;
+		}
+		
+		/* @keyframes 名字{} */
+		@keyframes zhuandong {
+			from {
+				transform:rotate(0deg);
+			}
+			to {
+				transform:rotate(360deg);
+			}
+		}
+	</style>
+	<body>
+		<div class="fuqin">
+			<div class="son" style="border-color: white white blue white;"></div>
+			<div class="son" style="border-color: white white white blue;"></div>
+			<div class="son" style="border-color: white blue white white;"></div>
+			<div class="son" style="border-color: blue white white white;"></div>
+		</div>
+	</body>
+</html>
